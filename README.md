@@ -4,7 +4,7 @@ Cohort repository of the workshop "From raw data to a website for humans: a live
 
 This repository holds what the participants touch on GitHub:
 
-- The issue **Check in: your first contribution**, pinned. Step 2 of the pre-work, due on Friday 8 January 2027: everyone posts one comment there with one line on the kind of data they work with, without name and institution. It tests the GitHub account and shows where to type.
+- The issue **Check in: your first contribution**, pinned. Step 3 of the pre-work, due on Friday 8 January 2027: everyone posts one comment there with one line on the kind of data they work with, without name and institution. It tests the GitHub account and shows where to type.
 - On the day, the issues through which the room contributes to the dataset we build together.
 
 Participants contribute through issues and comments only. Nobody edits files, makes a copy of the repository or joins an organisation, and nobody sends a dataset before the conference. `check-in-issue.md` holds the text of the check-in issue.
